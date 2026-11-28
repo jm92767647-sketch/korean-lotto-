@@ -2,8 +2,8 @@
   "source": "https://www.dhlottery.co.kr/selectMainInfo.do",
   "roundSource": "https://www.dhlottery.co.kr/lt645/selectPstLt645InfoNew.do?srchDir=center&srchLtEpsd=",
   "first": 1,
-  "last": 1251,
-  "total": 1251,
-  "fetchedAt": "2026-11-21T20:03:21.447Z",
-  "sha256": "f7b0fffa9218573043de87588489d333bcc51cd579ad09a1091d49c863156ee3"
+  "last": 1252,
+  "total": 1252,
+  "fetchedAt": "2026-11-28T20:53:24.367Z",
+  "sha256": "4cc35f873db3850d4137cf020d3516930b0c0c61216c6aa42bf2a059a89877c4"
 }
